@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AlphabetSorting.vcxproj" Id="e77a05f0-b896-4fd0-bffb-2be6f1971ddc" />
+</Solution>
